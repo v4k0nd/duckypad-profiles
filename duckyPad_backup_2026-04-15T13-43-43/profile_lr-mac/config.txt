@@ -1,0 +1,23 @@
+z1 red
+z2 yellow
+z3 blue
+z4 bef/aft
+z5 scd dis
+z6 denoise
+z7 reject
+z8 unflag
+z9 pick
+z10 lib
+z11 dev
+z13 undo
+z14 auto s
+z15 auto w
+BG_COLOR 84 22 180
+SWCOLOR_1 177 46 49
+SWCOLOR_2 211 214 40
+SWCOLOR_3 65 111 206
+SWCOLOR_10 0 128 192
+SWCOLOR_11 0 128 192
+SWCOLOR_13 215 4 40
+SWCOLOR_14 215 4 40
+SWCOLOR_15 215 4 40

@@ -1,0 +1,5 @@
+z2 setdet
+z11 startsp
+z12 endspac
+z14 sleep
+BG_COLOR 84 22 180

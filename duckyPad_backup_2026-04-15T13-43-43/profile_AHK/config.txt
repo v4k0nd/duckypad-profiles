@@ -1,0 +1,4 @@
+z13 !date
+z14 !time
+z15 !tstamp
+BG_COLOR 84 22 180

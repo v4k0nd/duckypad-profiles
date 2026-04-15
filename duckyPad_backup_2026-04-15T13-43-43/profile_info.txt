@@ -1,0 +1,15 @@
+1 windows
+2 browser
+3 photoshop
+4 lr-win
+5 lr-mac
+6 premier
+7 twitch
+8 WASD
+9 numpad
+10 mouse
+11 AHK
+12 webdev
+13 Wireshark
+14 duckypad
+15 HA
